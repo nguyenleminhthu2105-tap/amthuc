@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap 5 Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style2.css">
+  <style>
+    .row{
+    margin-bottom: 30px;
+    margin-top: 50px;
+    }
+    
+    .card {
+      background-color: rgb(155, 199, 224);
+      border: 1px solid rgb(155, 199, 224);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow:  0 4px 10px rgba(219, 112, 147, 0.12);
+    }
+    .card:hover {
+      transform: translate(-10px);
+      box-shadow: 0 6px 15px rgba(219, 112, 147, 0.25);
+    }
+  </style>
+</head>
+<body>
+    <header>
+    <div class="container-fluid p-5 bg-primary text-white text-center">
+        <img src="img/nước.png" alt="logo" class="logo">
+        <h1>ẨM THỰC VIỆT NAM</h1>
+        <p>TINH HOA ĐẤT VIỆT</p>
+    </div>
+    </header>
+
+  <div class="container mt-5">  
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"> <i class="bi bi-house-add"></i>Trang chủ</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-suitcase2-fill"></i>Giới thiệu</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="oder.html">Phở</a></li>
+              <li><a class="dropdown-item" href="oder.html">Bún Đậu Mắm Tôm</a></li>
+              <li><a class="dropdown-item" href="oder.html">Thịt Kho Hột Vịt</a></li>
+              <li><a class="dropdown-item" href="oder.html">Mì Quảng</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.google.com/goto?url=CAESjwEBxCJF1-Jiu0X4udSYkiacspUFuqFksXzGsQLCPgs2KZFFkMtliJTXhjWTtL8OZj5tNFf8qHMXv7MWbsZRBD2ilHmtUjxn7Ru3ioh6gyyb6XGanRqOi3m_gZKxa13UlXU4FWVIIl_3KVibCTA0bAJiWQp8Qo2VrsFqxbrok_IGHiLAzD3cM6Zmo11OaXaO1A"> <i class="bi bi-suitcase2-fill"></i>Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="oder.html" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-suitcase2-fill"></i>Oder</a>
+        
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Ý tưởng</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Tỉm</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="container mt-5"> 
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="200">
+          <img src="img/vietnam2.jpg" class="d-block w-100" alt="..." >
+        </div>
+        <div class="carousel-item" data-bs-interval="200">
+          <img src="img/vietnam1.jpg" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</div>
+    <div>
+            <div>
+                 <div class="mt">Ẩm thực Việt Nam</div><div class="tk"> là cách gọi của phương thức chế biến món ăn, 
+                  nguyên lý pha trộn gia vị và những thói quen ăn uống nói chung của cộng đồng người Việt và các dân tộc 
+                  thuộc Việt trên đất nước Việt Nam. Tuy có ít nhiều sự khác biệt, ẩm thực Việt Nam vẫn bao hàm ý nghĩa khái 
+                  quát nhất để chỉ tất cả những món ăn phổ biến trong cộng đồng các dân tộc thiểu số nhưng đã tương đối phổ thông trong cộng đồng người Việt.
+                  <br>
+                  Trong văn hóa Việt Nam, ăn uống là cả một nghệ thuật, nó không chỉ nhằm đáp ứng yêu cầu cơ bản của con người mà 
+                  còn có mối quan hệ mật thiết đến lối sống, truyền thống dân tộc, được thể hiện rất rõ qua những dụng cụ được dùng 
+                  trong bữa ăn, cách ứng xử với mọi người trong khi ăn. Vì thế việc ăn uống còn minh chứng cho lịch sử và sự hình thành 
+                  nền văn hoá của Việt Nam. Các món ăn qua từng giai đoạn nói lên được cuộc sống, con người của giai đoạn đó và của vùng đất
+                   nơi đã sản sinh ra mỗi món ăn</div></div>
+                <br>
+                <h2 class="mt">Đặc điểm</h2>
+                 <br>
+                <div class="tk">Việt Nam là một nước thiên về nông nghiệp thuộc đới khí hậu nhiệt đới, vùng nhiệt đới gió mùa. Ngoài ra, 
+                  lãnh thổ Việt Nam được chia ra ba miền rõ rệt là Bắc, Trung, Nam. Chính các đặc điểm về địa lý, văn hóa, dân tộc, khí hậu 
+                  đã quy định những đặc điểm riêng của ẩm thực từng vùng – miền. Mỗi miền có một nét, khẩu vị cách chế biến đặc trưng. Điều đó 
+                  góp phần làm ẩm thực Việt Nam phong phú, đa dạng. Nền văn minh lúa nước của Việt Nam khiến rất nhiều món ăn và nguyên liệu nấu ăn 
+                  có nguồn gốc từ lúa gạo (khác với cây lúa mì hoặc lúa mạch, ngũ cốc như các vùng khác). Đây là một văn hóa ăn uống sử dụng rất nhiều 
+                  loại rau (luộc, xào, làm dưa, ăn sống); nhiều loại nước canh đặc biệt là canh chua, trong khi đó số lượng các món ăn có dinh dưỡng từ 
+                  động vật thường ít hơn. Những loại thịt được dùng phổ biến nhất là thịt heo (lợn), bò, gà, ngan, vịt, các loại tôm, cá, cua, ốc, hến, 
+                  trai, sò,... Những món ăn chế biến từ những loại thịt ít thông dụng hơn như thịt dê, thịt trâu. Các loại thịt rùa, thịt rắn,ba ba Việt 
+                  Nam đã cấm săn bắn, giết mổ thịt thú rừng, còn thịt chuột chỉ một ít người dân sử dụng làm thực phẩm... thường không phải là nguồn thịt chính, 
+                  nhiều khi được coi là đặc sản và chỉ được sử dụng trong một dịp liên hoan nào đó với rượu uống kèm. Người Việt cũng có một số món ăn chay theo 
+                  kiểu ăn chay trong đạo Phật hoặc mục đích khác được chế biến từ các loại thực vật, không có nguồn thực phẩm từ động vật. Tuy nhiên, trong cộng 
+                  đồng thì lại có ít người ăn chay trường, chỉ có các sư thầy trong các chùa hoặc người bị bệnh nặng buộc phải ăn kiêng.</div>
+                <br>
+            </div>
+    </div>
+</body>
+</html>
